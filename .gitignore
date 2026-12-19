@@ -1,11 +1,2 @@
-# Exclude local reference/template folder
-info/
-
-# Office temporary lock files
-~$*
-
-# OS / IDE files
-.DS_Store
-Thumbs.db
-.idea/
-.vscode/
+node_modules
+dist
